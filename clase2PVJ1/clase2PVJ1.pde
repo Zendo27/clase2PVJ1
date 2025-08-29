@@ -3,9 +3,13 @@ int x= height*2;
 int y= width*2;
 
 void setup(){
-size(400,400);
+  size(400,400);
 }
 
 void draw(){
-circle(x,y,radio);
+  background(0,0,0);
+  fill(150,0,0);
+  circle(x,y,radio);
+  fill(255,255,255);
+  circle(x,y,radio/2);
 }
