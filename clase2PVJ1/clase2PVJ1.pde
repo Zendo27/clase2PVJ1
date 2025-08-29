@@ -11,5 +11,7 @@ void draw(){
   fill(150,0,0);
   circle(x,y,radio);
   fill(255,255,255);
-  circle(x,y,radio/2);
+  circle(x,y,radio/1.5);
+  fill(0,0,150);
+  ellipse(x,y,100,50);
 }
